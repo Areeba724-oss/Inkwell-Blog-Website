@@ -1,4 +1,4 @@
-# 📝 Blog Webs ite(Inkwell)
+# 📝 Blog Website(Inkwell)
 
 A modern full-stack **Blog Application** developed using the **MERN stack**. The application allows users to securely register and log in, create and manage blog posts, upload images, and interact with a responsive blogging interface.
 
